@@ -19,8 +19,8 @@ substitutions:
   DEVICE_FRIENDLY_NAME: "My waveshare5-dim"
 
   # The glass: the panel's own pixels and its density, 1187 diagonal pixels over 5.0 inches.
-  PANEL_W: "1024"
-  PANEL_H: "600"
+  PANEL_W: "800"
+  PANEL_H: "480"
   DISPLAY_DPI: "237.367"
   # The tile grid: columns and rows of cells lying down, and standing up.
   GRID_COLS: "4"
@@ -40,4 +40,4 @@ substitutions:
 
 esp32:
   # An 8 MB partition layout also fits the 16 MB variant.
-  flash_size: 16MB
+  flash_size: 8MB
